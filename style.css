@@ -82,6 +82,7 @@ h3 { font-size: 1.75rem; font-weight: 600; line-height: 1.2; }
 .phare .technos { color: var(--trait); }
 .grille { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 1.5rem; }
 .grille article { padding: 2rem; border-radius: 8px; background: var(--brume); }
+.grille article:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .grille h3 { margin-bottom: .75rem; }
 .grille .technos { margin-top: 1.5rem; }
 
