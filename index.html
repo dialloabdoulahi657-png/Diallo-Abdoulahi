@@ -8,9 +8,13 @@
   <meta name="theme-color" content="#1647B5">
   <link rel="icon" href="images/icone.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/barlow-semi-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+    <g id="bus"><rect x="-32" y="-15" width="64" height="30" rx="9" fill="#0C2252" stroke="#fff" stroke-width="3"/><rect x="17" y="-9" width="8" height="18" rx="3" fill="#fff"/><path d="M-22-6H8M-22 6H8" stroke="#C6D6F0" stroke-width="3" stroke-linecap="round"/></g>
+    <path id="bouteille" d="M-9-62h18v12c0 10 13 12 13 28v66c0 6-4 10-10 10h-24c-6 0-10-4-10-10v-66c0-16 13-18 13-28z"/>
+  </defs></svg>
   <a class="evitement" href="#contenu">Aller au contenu</a>
 
   <header class="entete">
@@ -25,12 +29,13 @@
         <a href="#contact">Contact</a>
       </nav>
     </div>
+    <span class="avancee" aria-hidden="true"></span>
   </header>
 
   <main id="contenu">
     <section class="accueil cadre" id="accueil">
-      <div>
-        <h1>Abdoulahi Diallo</h1>
+      <h1 aria-label="Abdoulahi Diallo"><span class="mot" aria-hidden="true">Abdoulahi</span> <span class="mot" aria-hidden="true">Diallo</span></h1>
+      <div class="presentation">
         <p class="intro">Informaticien programmeur à Abidjan. Je crée des logiciels de gestion pour le transport, la livraison et la vente.</p>
         <p class="grand">Je dirige une équipe de 3 personnes et j’échange directement avec les clients. Je suis disponible dès maintenant pour un nouvel emploi.</p>
         <p class="actions">
@@ -38,18 +43,22 @@
           <a class="bouton" href="#projets">Voir mes projets</a>
         </p>
       </div>
-      <img src="images/abdoulahi-diallo.jpg" width="508" height="537" alt="Portrait d’Abdoulahi Diallo en costume gris et cravate bleue">
+      <div class="photo"><img src="images/abdoulahi-diallo.jpg" width="508" height="537" alt="Portrait d’Abdoulahi Diallo en costume gris et cravate bleue"></div>
     </section>
 
     <section class="bande" id="parcours">
       <div class="cadre">
         <h2>De Dakar à Abidjan</h2>
+        <div class="trajet">
         <ol class="ligne">
-          <li><h3>2021</h3><p><strong>Baccalauréat série S2</strong></p><p>Dakar</p></li>
-          <li><h3>2024</h3><p><strong>BTS Informatique Développeur d’Application</strong></p><p>Abidjan</p></li>
-          <li><h3>2025</h3><p><strong>Stage chez Enerccom</strong></p></li>
-          <li class="actuel"><h3>Depuis mars 2026</h3><p><strong>Développeur et chef de projet chez Eafribus Group</strong></p></li>
+          <li><span class="voie" aria-hidden="true"></span><span class="arret" aria-hidden="true"></span><h3>2021</h3><p><strong>Baccalauréat série S2</strong></p><p>Dakar</p></li>
+          <li><span class="voie" aria-hidden="true"></span><span class="arret" aria-hidden="true"></span><h3>2024</h3><p><strong>BTS Informatique Développeur d’Application</strong></p><p>Abidjan</p></li>
+          <li><span class="voie" aria-hidden="true"></span><span class="arret" aria-hidden="true"></span><h3>2025</h3><p><strong>Stage chez Enerccom</strong></p></li>
+          <li class="actuel"><span class="voie" aria-hidden="true"></span><span class="arret" aria-hidden="true"></span><h3>Depuis mars 2026</h3><p><strong>Développeur et chef de projet chez Eafribus Group</strong></p></li>
+          <li class="suite"><span class="voie" aria-hidden="true"></span><span class="arret" aria-hidden="true"></span><h3>Prochain arrêt</h3><p><strong><a href="#contact">Votre entreprise</a></strong></p></li>
         </ol>
+        <svg class="bus" viewBox="-34 -17 68 34" width="68" height="34" aria-hidden="true"><use href="#bus"/></svg>
+        </div>
       </div>
     </section>
 
@@ -101,33 +110,48 @@
           <p class="grand">Système de gestion intégré pour le transport interurbain&nbsp;: réservations, vente au guichet, flotte de bus, carburant, maintenance et rapports.</p>
           <p class="technos">React, TypeScript, Supabase</p>
         </div>
-        <svg viewBox="0 0 512 248" aria-hidden="true"><path d="M14 2H454A56 56 0 0 1 510 58V190A56 56 0 0 1 454 246H14A12 12 0 0 1 2 234V14A12 12 0 0 1 14 2Z" fill="none" stroke="#fff" stroke-width="3"/><g fill="#fff" stroke="#fff" stroke-width="2"><rect x="24" y="24" width="34" height="34" rx="5"/><rect x="24" y="68" width="34" height="34" rx="5"/><rect x="24" y="142" width="34" height="34" rx="5"/><rect x="24" y="186" width="34" height="34" rx="5" fill="none"/><rect x="68" y="24" width="34" height="34" rx="5"/><rect x="68" y="68" width="34" height="34" rx="5"/><rect x="68" y="142" width="34" height="34" rx="5"/><rect x="68" y="186" width="34" height="34" rx="5"/><rect x="112" y="24" width="34" height="34" rx="5" fill="none"/><rect x="112" y="68" width="34" height="34" rx="5"/><rect x="112" y="142" width="34" height="34" rx="5"/><rect x="112" y="186" width="34" height="34" rx="5"/><rect x="156" y="24" width="34" height="34" rx="5"/><rect x="156" y="68" width="34" height="34" rx="5"/><rect x="156" y="142" width="34" height="34" rx="5" fill="none"/><rect x="156" y="186" width="34" height="34" rx="5"/><rect x="200" y="24" width="34" height="34" rx="5"/><rect x="200" y="68" width="34" height="34" rx="5" fill="none"/><rect x="200" y="142" width="34" height="34" rx="5"/><rect x="200" y="186" width="34" height="34" rx="5"/><rect x="244" y="24" width="34" height="34" rx="5"/><rect x="244" y="68" width="34" height="34" rx="5"/><rect x="244" y="142" width="34" height="34" rx="5" fill="none"/><rect x="244" y="186" width="34" height="34" rx="5" fill="none"/><rect x="288" y="24" width="34" height="34" rx="5"/><rect x="288" y="68" width="34" height="34" rx="5"/><rect x="288" y="142" width="34" height="34" rx="5"/><rect x="288" y="186" width="34" height="34" rx="5"/><rect x="332" y="24" width="34" height="34" rx="5"/><rect x="332" y="68" width="34" height="34" rx="5" fill="none"/><rect x="332" y="142" width="34" height="34" rx="5"/><rect x="332" y="186" width="34" height="34" rx="5"/><rect x="376" y="24" width="34" height="34" rx="5"/><rect x="376" y="68" width="34" height="34" rx="5" fill="none"/><rect x="376" y="142" width="34" height="34" rx="5"/><rect x="376" y="186" width="34" height="34" rx="5" fill="none"/><rect x="420" y="24" width="34" height="34" rx="5"/><rect x="420" y="68" width="34" height="34" rx="5"/><rect x="420" y="142" width="34" height="34" rx="5"/><rect x="420" y="186" width="34" height="34" rx="5"/></g></svg>
+        <div class="demo" aria-hidden="true"><svg class="plan" viewBox="0 0 512 248" aria-hidden="true"><path d="M14 2H454A56 56 0 0 1 510 58V190A56 56 0 0 1 454 246H14A12 12 0 0 1 2 234V14A12 12 0 0 1 14 2Z" fill="none" stroke="#fff" stroke-width="3"/><g class="sieges" fill="#fff" stroke="#fff" stroke-width="2"><rect x="24" y="24" width="34" height="34" rx="5"/><rect x="24" y="68" width="34" height="34" rx="5"/><rect x="24" y="142" width="34" height="34" rx="5"/><rect x="24" y="186" width="34" height="34" rx="5" class="libre"/><rect x="68" y="24" width="34" height="34" rx="5"/><rect x="68" y="68" width="34" height="34" rx="5"/><rect x="68" y="142" width="34" height="34" rx="5"/><rect x="68" y="186" width="34" height="34" rx="5"/><rect x="112" y="24" width="34" height="34" rx="5" class="libre"/><rect x="112" y="68" width="34" height="34" rx="5"/><rect x="112" y="142" width="34" height="34" rx="5"/><rect x="112" y="186" width="34" height="34" rx="5"/><rect x="156" y="24" width="34" height="34" rx="5"/><rect x="156" y="68" width="34" height="34" rx="5"/><rect x="156" y="142" width="34" height="34" rx="5" class="libre"/><rect x="156" y="186" width="34" height="34" rx="5"/><rect x="200" y="24" width="34" height="34" rx="5"/><rect x="200" y="68" width="34" height="34" rx="5" class="libre"/><rect x="200" y="142" width="34" height="34" rx="5"/><rect x="200" y="186" width="34" height="34" rx="5"/><rect x="244" y="24" width="34" height="34" rx="5"/><rect x="244" y="68" width="34" height="34" rx="5"/><rect x="244" y="142" width="34" height="34" rx="5" class="libre"/><rect x="244" y="186" width="34" height="34" rx="5" class="libre"/><rect x="288" y="24" width="34" height="34" rx="5"/><rect x="288" y="68" width="34" height="34" rx="5"/><rect x="288" y="142" width="34" height="34" rx="5"/><rect x="288" y="186" width="34" height="34" rx="5"/><rect x="332" y="24" width="34" height="34" rx="5"/><rect x="332" y="68" width="34" height="34" rx="5" class="libre"/><rect x="332" y="142" width="34" height="34" rx="5"/><rect x="332" y="186" width="34" height="34" rx="5"/><rect x="376" y="24" width="34" height="34" rx="5"/><rect x="376" y="68" width="34" height="34" rx="5" class="libre"/><rect x="376" y="142" width="34" height="34" rx="5"/><rect x="376" y="186" width="34" height="34" rx="5" class="libre"/><rect x="420" y="24" width="34" height="34" rx="5"/><rect x="420" y="68" width="34" height="34" rx="5"/><rect x="420" y="142" width="34" height="34" rx="5"/><rect x="420" y="186" width="34" height="34" rx="5"/></g></svg><p><span class="vendus">31</span> places vendues sur 40. Choisissez un siège pour le réserver.</p></div>
       </article>
       <div class="grille">
         <article>
+          <svg class="scene" viewBox="0 0 480 200" aria-hidden="true"><path d="M50 150C150 150 140 50 240 50S330 150 430 150" fill="none" stroke="#C6D6F0" stroke-width="12" stroke-linecap="round"/><path class="flux" d="M50 150C150 150 140 50 240 50S330 150 430 150" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="8 10"/><g fill="#fff" stroke="#1647B5" stroke-width="6"><circle cx="50" cy="150" r="13"/><circle cx="240" cy="50" r="13"/><circle cx="430" cy="150" r="13"/></g><g><use href="#bus"/><animateMotion dur="8s" repeatCount="indefinite" rotate="auto" calcMode="spline" keyTimes="0;.42;.54;.94;1" keyPoints="0;.5;.5;1;1" keySplines=".5 0 .3 1;0 0 1 1;.5 0 .3 1;0 0 1 1" path="M50 150C150 150 140 50 240 50S330 150 430 150"/></g></svg>
+          <div class="texte">
           <h3>Kolo Transport</h3>
           <p>Plateforme de gestion du transport interurbain, adaptée aux besoins de la société Kolo Transport.</p>
           <p class="technos">React, TypeScript, Supabase</p>
+          </div>
         </article>
         <article>
+          <svg class="scene" viewBox="0 0 480 200" aria-hidden="true"><clipPath id="remplir"><path d="M-60 170L90 170L330 78H600V190H-60Z"/></clipPath><g clip-path="url(#remplir)"><g fill="#1647B5"><use href="#bouteille" x="-48" y="110"/><use href="#bouteille" x="48" y="110"/><use href="#bouteille" x="144" y="110"/><use href="#bouteille" x="240" y="110"/><use href="#bouteille" x="336" y="110"/><use href="#bouteille" x="432" y="110"/><use href="#bouteille" x="528" y="110"/><animateTransform attributeName="transform" type="translate" from="0 0" to="96 0" dur="3.2s" repeatCount="indefinite"/></g></g><g fill="none" stroke="#0C2252" stroke-width="4"><use href="#bouteille" x="-48" y="110"/><use href="#bouteille" x="48" y="110"/><use href="#bouteille" x="144" y="110"/><use href="#bouteille" x="240" y="110"/><use href="#bouteille" x="336" y="110"/><use href="#bouteille" x="432" y="110"/><use href="#bouteille" x="528" y="110"/><animateTransform attributeName="transform" type="translate" from="0 0" to="96 0" dur="3.2s" repeatCount="indefinite"/></g><g fill="#0C2252"><rect x="-59" y="36" width="22" height="11" rx="3"/><rect x="37" y="36" width="22" height="11" rx="3"/><rect x="133" y="36" width="22" height="11" rx="3"/><rect x="229" y="36" width="22" height="11" rx="3"/><rect x="325" y="36" width="22" height="11" rx="3"/><rect x="421" y="36" width="22" height="11" rx="3"/><rect x="517" y="36" width="22" height="11" rx="3"/><animateTransform attributeName="transform" type="translate" from="0 0" to="96 0" dur="3.2s" repeatCount="indefinite"/></g><path d="M0 176H480" stroke="#0C2252" stroke-width="6"/><path class="flux" d="M0 186H480" stroke="#C6D6F0" stroke-width="6" stroke-dasharray="12 12"/></svg>
+          <div class="texte">
           <h3>StarFresh</h3>
           <p>Gestion commerciale d’un producteur d’eau minérale et de boissons&nbsp;: commandes, livraisons, facturation et stocks. Interface en français et en chinois.</p>
           <p class="technos">React, TypeScript, Supabase</p>
+          </div>
         </article>
         <article>
+          <svg class="scene" viewBox="0 0 480 200" aria-hidden="true"><path d="M0 45H480M0 95H480M0 160H480M60 0V200M170 0V200M300 0V200M410 0V200" stroke="#fff" stroke-width="14"/><path d="M60 160H170V95H300V45H410" fill="none" stroke="#C6D6F0" stroke-width="8" stroke-linejoin="round"/><path class="route" d="M60 160H170V95H300V45H410" pathLength="1" fill="none" stroke="#1647B5" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/><circle cx="60" cy="160" r="11" fill="#fff" stroke="#1647B5" stroke-width="6"/><g transform="translate(410 45)"><circle class="onde" r="16" fill="none" stroke="#1647B5" stroke-width="3"/><path d="M0 4C-18-16-18-40 0-40S18-16 0 4Z" fill="#0C2252"/><circle cy="-22" r="6" fill="#fff"/></g><g><rect x="-16" y="-16" width="32" height="32" rx="4" fill="#0C2252" stroke="#fff" stroke-width="3"/><path d="M0-15V15M-7-6H7" stroke="#C6D6F0" stroke-width="3"/><animateMotion dur="6s" repeatCount="indefinite" calcMode="linear" keyTimes="0;.75;1" keyPoints="0;1;1" path="M60 160H170V95H300V45H410"/></g></svg>
+          <div class="texte">
           <h3>TSR</h3>
           <p>Logiciel de gestion et de livraison de colis, avec cartographie.</p>
           <p class="technos">React, Supabase, Google Maps</p>
+          </div>
         </article>
         <article>
+          <svg class="scene" viewBox="0 0 480 200" aria-hidden="true"><rect x="118" y="16" width="138" height="190" rx="18" fill="#fff" stroke="#0C2252" stroke-width="5"/><g transform="translate(138 44)"><rect width="24" height="24" rx="6" fill="#fff" stroke="#1647B5" stroke-width="3"/><path class="coche" style="--n:0" d="M6 12l5 5 8-10" pathLength="1" fill="none" stroke="#1647B5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 12H96" stroke="#C6D6F0" stroke-width="8" stroke-linecap="round"/></g><g transform="translate(138 82)"><rect width="24" height="24" rx="6" fill="#fff" stroke="#1647B5" stroke-width="3"/><path class="coche" style="--n:1" d="M6 12l5 5 8-10" pathLength="1" fill="none" stroke="#1647B5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 12H82" stroke="#C6D6F0" stroke-width="8" stroke-linecap="round"/></g><g transform="translate(138 120)"><rect width="24" height="24" rx="6" fill="#fff" stroke="#1647B5" stroke-width="3"/><path class="coche" style="--n:2" d="M6 12l5 5 8-10" pathLength="1" fill="none" stroke="#1647B5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 12H100" stroke="#C6D6F0" stroke-width="8" stroke-linecap="round"/></g><g transform="translate(350 92)"><circle class="onde" r="22" fill="none" stroke="#1647B5" stroke-width="3"/><circle class="onde tard" r="22" fill="none" stroke="#1647B5" stroke-width="3"/><circle r="13" fill="#1647B5" stroke="#fff" stroke-width="4"/></g><path class="vague" d="M-80 184q20-14 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0V210H-80Z" fill="#1647B5"/></svg>
+          <div class="texte">
           <h3>Collecte de données au port</h3>
           <p>Plateforme de collecte de données sur le terrain&nbsp;: création de formulaires en glisser-déposer, saisie sur mobile même hors ligne, position GPS, scan de QR codes et partage par lien public.</p>
           <p class="technos">React, TypeScript, Supabase</p>
+          </div>
         </article>
         <article>
+          <svg class="scene" viewBox="0 0 480 200" aria-hidden="true"><rect x="40" y="18" width="400" height="84" rx="12" fill="#0C2252"/><text class="numero" x="72" y="77" fill="#fff" font-size="50" font-weight="700">A 042</text><text x="408" y="73" fill="#C6D6F0" font-size="28" font-weight="600" text-anchor="end">Guichet 3</text><g class="file" fill="#1647B5"><circle class="premier" cx="300" cy="150" r="15"/><circle cx="248" cy="150" r="15"/><circle cx="196" cy="150" r="15"/><circle cx="144" cy="150" r="15"/><circle cx="92" cy="150" r="15"/><circle cx="40" cy="150" r="15"/><circle cx="-12" cy="150" r="15"/></g><rect x="376" y="126" width="64" height="48" rx="8" fill="none" stroke="#1647B5" stroke-width="5"/></svg>
+          <div class="texte">
           <h3>SmartQueue 360</h3>
           <p>Plateforme de gestion de file d’attente&nbsp;: tickets sur borne, appel aux guichets, écran de salle, rendez-vous et gestion des priorités. Le visiteur peut suivre son tour depuis une page web.</p>
           <p class="technos">Next.js, TypeScript, Supabase</p>
+          </div>
         </article>
       </div>
     </section>
@@ -149,6 +173,7 @@
     <div class="cadre">
       <h2>Vous recrutez&nbsp;? Écrivez-moi.</h2>
       <p class="grand">Je suis à Marcory, Abidjan, et disponible immédiatement.</p>
+      <p class="actions"><a class="bouton" href="mailto:dialloabdoulahi657@gmail.com">M’écrire un e-mail</a> <button class="bouton discret copier" type="button" data-texte="dialloabdoulahi657@gmail.com" aria-live="polite">Copier l’adresse</button></p>
       <dl>
         <div><dt>E-mail</dt><dd><a href="mailto:dialloabdoulahi657@gmail.com">dialloabdoulahi657@gmail.com</a></dd></div>
         <div><dt>Téléphone</dt><dd><a href="tel:+2250160321653">01 60 32 16 53</a></dd></div>
@@ -158,6 +183,6 @@
       </dl>
     </div>
   </footer>
-  <script src="script.js"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>
